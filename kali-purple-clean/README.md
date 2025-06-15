@@ -2,6 +2,12 @@
 
 ---
 
+### Preview:
+
+![kali-viola.png](kali-viola.png)
+
+---
+
 ## Installation:
 
 1. Download the archive
@@ -26,10 +32,6 @@ Set "Floating Xfce" as Xfce Screensaver
 
 ### Feel free to optimize ☄️
 
----
 
-## Preview:
-
-![kali-viola.png](kali-viola.png)
 
 
