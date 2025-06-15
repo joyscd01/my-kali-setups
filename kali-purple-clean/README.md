@@ -30,5 +30,6 @@ Set "Floating Xfce" as Xfce Screensaver
 
 ## Preview:
 
-![kali-viola.png…]()
+![Uploading kali-viola.png…]()
+
 
