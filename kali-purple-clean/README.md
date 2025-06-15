@@ -14,8 +14,6 @@
 
 4. sudo reboot
 
----
-
 ## Post-Installation:
 
 If the Desktop wallpaper doesn't change set it manually.
