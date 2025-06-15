@@ -25,3 +25,9 @@ Set "Floating Xfce" as Xfce Screensaver
 .
 
 ### Feel free to optimize ☄️
+
+---
+
+## Preview:
+
+![Uploading kali-viola.png…]()
