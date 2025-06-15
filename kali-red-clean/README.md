@@ -4,15 +4,15 @@
 
 ## Installation:
 
-    Download the archive
+1. Download the archive
 
-    Extract into Desktop
+2. Extract into Desktop
 
-    chmod +x install.sh
+3. chmod +x install.sh
 
-    run ./install.sh from a non-sudo user
+4. run ./install.sh from a non-sudo user
 
-    sudo reboot
+5. sudo reboot
 
 ## Post-Installation:
 
