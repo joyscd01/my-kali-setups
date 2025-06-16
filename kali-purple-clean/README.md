@@ -20,11 +20,11 @@
 
 ## Post-Installation:
 
-If the Desktop wallpaper doesn't change, set it manually
+- If the Desktop wallpaper doesn't change, set it manually
 
-Set "BlackOnRandomLight" as Color scheme in terminal's preferences
+- Set "BlackOnRandomLight" as Color scheme in terminal's preferences
 
-Set "Floating Xfce" as the Xfce Screensaver
+- Set "Floating Xfce" as the Xfce Screensaver
 
 .
 
