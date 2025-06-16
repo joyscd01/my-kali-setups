@@ -1,4 +1,4 @@
-# 💔 My kali red setup
+# 💔 my kali red setup
 
 ---
 
@@ -11,21 +11,21 @@
 
 1. Download the archive
 
-2. Extract into Desktop
+2. Extract it to your Desktop
 
-3. chmod +x install.sh
+3. Make the script executable: `chmod +x install.sh`
 
-4. run ./install.sh from a non-sudo user
+4. run the script as a non-root user: `./install.sh`
 
-5. sudo reboot
+5. Reboot `sudo reboot`
 
 ## Post-Installation:
 
-If the Desktop wallpaper doesn't change set it manually.
+If the Desktop wallpaper doesn't change, set it manually.
 
-Set "Floating Xfce" as Xfce Screensaver.
+Set "Floating Xfce" as the Xfce Screensaver.
 
-Change manually CPU Graph color (Color 1: red, Color 2: white)
+Change CPU Graph colors manually (Color 1: red, Color 2: white)
 
 .
 
