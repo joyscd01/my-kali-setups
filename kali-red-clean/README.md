@@ -2,6 +2,11 @@
 
 ---
 
+### Preview:
+
+![kali-rossa.png](kali-rossa.png)
+
+
 ## Installation:
 
 1. Download the archive
