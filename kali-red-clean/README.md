@@ -1,4 +1,4 @@
-# 💔 my kali red setup
+# 💔 My kali red setup
 
 ---
 
