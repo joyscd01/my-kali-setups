@@ -21,11 +21,11 @@
 
 ## Post-Installation:
 
-If the Desktop wallpaper doesn't change, set it manually.
+- If the Desktop wallpaper doesn't change, set it manually
 
-Set "Floating Xfce" as the Xfce Screensaver.
+- Set "Floating Xfce" as the Xfce Screensaver
 
-Change CPU Graph colors manually (Color 1: red, Color 2: white)
+- Change CPU Graph colors manually (Color 1: red, Color 2: white)
 
 .
 
