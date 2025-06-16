@@ -1,7 +1,5 @@
 # ☄️ My kali purple setup
 
----
-
 ### Preview:
 
 ![kali-viola.png](kali-viola.png)
