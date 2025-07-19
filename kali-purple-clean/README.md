@@ -22,7 +22,8 @@
 
 - If the Desktop wallpaper doesn't change, set it manually
 
-- Set "BlackOnRandomLight" as Color scheme in terminal's preferences
+- Set the terminal's color scheme to **Ubuntu** for best readability and visual consistency.
+  If you want your terminal to look exactly like the screenshot, switch to **BlackOnRandomLight** instead.
 
 - Set "Floating Xfce" as the Xfce Screensaver
 
