@@ -9,15 +9,11 @@
 
 ## Installation:
 
-1. Download the archive
+1. Make the script executable: `chmod +x install.sh`
 
-2. Extract it to your Desktop
+2. run the script as a non-root user: `./install.sh`
 
-3. Make the script executable: `chmod +x install.sh`
-
-4. run the script as a non-root user: `./install.sh`
-
-5. Reboot `sudo reboot`
+3. Reboot `sudo reboot`
 
 ## Post-Installation:
 
