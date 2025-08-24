@@ -4,6 +4,7 @@
 
 ![kali-rossa.png](kali-rossa.png)
 
+---
 
 ## Installation:
 
