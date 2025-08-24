@@ -4,7 +4,7 @@ echo -e "\e[1;36m[🧞] Updating System...\e[0m"
 sudo apt update && sudo apt full-upgrade -y
 
 echo -e "\e[1;36m[🧞] Installing tools...\e[0m"
-sudo apt install -y git curl wget thunar flameshot chromium chisel mingw-w64 feroxbuster obsidian snmp gobuster ffuf dirbuster burpsuite wpscan socat nishang hashcat sqlmap mariadb-client-core hydra smbmap smbclient netexec ldap-utils freerdp3-x11 proxychains golang-go # ADD
+sudo apt install -y git ffuf mariadb-client-core snmp smbmap gobuster golang-go hydra socat mingw-w64 wpscan thunar obsidian curl hashcat ldap-utils feroxbuster chromium smbclient dirbuster flameshot freerdp3-x11 proxychains netexec sqlmap nishang burpsuite wget chisel # ADD
 
 go install github.com/ropnop/kerbrute@latest
 
