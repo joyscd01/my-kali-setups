@@ -1,7 +1,5 @@
 # 💔 My kali red setup
 
----
-
 ### Preview:
 
 ![kali-rossa.png](kali-rossa.png)
