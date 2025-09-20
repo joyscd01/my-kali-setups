@@ -10,9 +10,9 @@
 
 1. Make the script executable: `chmod +x install.sh`
 
-2. run the script as a non-root user: `./install.sh`
+2. Run the script as a non-root user: `./install.sh`
 
-3. Reboot `sudo reboot`
+3. Reboot: `sudo reboot`
 
 ## Post-Installation:
 
@@ -20,7 +20,9 @@
 
 - Set "Floating Xfce" as the Xfce Screensaver
 
-- Change CPU Graph colors manually (Color 1: red, Color 2: white)
+- Adjust CPU Graph colors manually via panel properties
+
+- If the GenMon plugin show "(genmon)XXX" instead of the VPN, right-click it → Properties → Uncheck **Label**, enter /usr/share/kali-themes/xfce4-panel-genmon-vpnip.sh in the **Command** field and change font to **Fira Code 11**
 
 .
 
