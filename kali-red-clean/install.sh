@@ -88,4 +88,13 @@ default-user-image = #emblem-debian
 keyboard = onboard
 EOF
 
+# Setting qterminal preferences
+mkdir -p ~/.config/qterminal.org
+sudo tee ~/.config/qterminal.org/qterminal.ini > /dev/null <<EOF
+[General]
+colorScheme=Kali-Dark
+fontFamily=Fira Code
+fontSize=12
+EOF
+
 echo -e "\e[1;31m[DONE] Kali Rossa successfully configured! Please reboot to apply all changes.\e[0m"
