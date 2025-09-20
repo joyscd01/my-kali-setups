@@ -20,12 +20,8 @@
 
 - Set "Floating Xfce" as the Xfce Screensaver
 
-- If the GenMon plugin show "(genmon)XXX" instead of the VPN, right-click it → Properties → Uncheck **Label** and enter `/usr/share/kali-themes/xfce4-panel-genmon-vpnip.sh` in the **Command** field
+- If the GenMon plugin show "(genmon)XXX" instead of the VPN, right-click it → Properties → Uncheck **Label**, enter `/usr/share/kali-themes/xfce4-panel-genmon-vpnip.sh` in the **Command** field and change font to **Fira Code 11**
 
 .
 
 ### Feel free to optimize ☄️
-
-
-
-
