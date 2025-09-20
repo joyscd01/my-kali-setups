@@ -4,7 +4,7 @@ echo -e "\e[1;36m[🧞] Updating System...\e[0m"
 sudo apt update && sudo apt full-upgrade -y
 
 echo -e "\e[1;36m[🧞] Installing tools...\e[0m"
-sudo apt install -y git ffuf mariadb-client-core snmp smbmap gobuster golang-go hydra socat mingw-w64 wpscan thunar obsidian curl hashcat ldap-utils feroxbuster chromium smbclient dirbuster flameshot freerdp3-x11 proxychains netexec sqlmap nishang burpsuite wget chisel # ADD
+sudo apt install -y git ffuf mariadb-client-core snmp smbmap gobuster golang-go hydra socat mingw-w64 wpscan thunar obsidian curl hashcat ldap-utils feroxbuster chromium smbclient dirbuster flameshot freerdp3-x11 proxychains netexec sqlmap nishang burpsuite wget chisel 
 
 go install github.com/ropnop/kerbrute@latest
 
@@ -67,6 +67,15 @@ clock-format = %d %b, %H:%M
 screensaver-timeout = 60
 default-user-image = #emblem-debian-white
 keyboard = onboard
+EOF
+
+# Setting qterminal preferences
+mkdir -p ~/.config/qterminal.org
+sudo tee ~/.config/qterminal.org/qterminal.ini > /dev/null <<EOF
+[General]
+colorScheme=Violet
+fontFamily=Fira Code
+fontSize=11
 EOF
 
 echo -e "\e[1;36m[DONE] Kali Viola successfully configured! Please reboot to apply all changes.\e[0m"
