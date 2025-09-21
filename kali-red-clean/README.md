@@ -22,7 +22,7 @@
 
 - Adjust CPU Graph colors manually via panel properties
 
-- If the GenMon plugin show "(genmon)XXX" instead of the VPN, right-click it → Properties → Uncheck **Label**, enter /usr/share/kali-themes/xfce4-panel-genmon-vpnip.sh in the **Command** field and change font to **Fira Code 11**
+- If the GenMon plugin show "(genmon)XXX" instead of the VPN, right-click it → Properties → Uncheck **Label**, enter `/usr/share/kali-themes/xfce4-panel-genmon-vpnip.sh` in the **Command** field and change font to **Fira Code 11**
 
 .
 
