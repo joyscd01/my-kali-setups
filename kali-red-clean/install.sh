@@ -46,6 +46,19 @@ xfconf-query -c xfwm4 -p /general/theme -s "Daloa"
 # Setting icons (Flat-Remix-Red-Dark)
 xfconf-query -c xsettings -p /Net/IconThemeName -s "Flat-Remix-Red-Dark"
 
+xfconf-query -c xfce4-panel -p /plugins/plugin-22/items -n -t string -s "+lock-screen" \
+ -t string -s "-switch-user" \
+ -t string -s "-separator" \
+ -t string -s "-suspend" \
+ -t string -s "-hibernate" \
+ -t string -s "-hybrid-sleep" \
+ -t string -s "-separator" \
+ -t string -s "+shutdown" \
+ -t string -s "-restart" \
+ -t string -s "-separator" \
+ -t string -s "-logout" \
+ -t string -s "-logout-dialog"
+
 # Setting red mouse selection
 xfconf-query -c xfce4-desktop -p /desktop-icons/selection-box-color --create -t string -s "#ff0000"
 
